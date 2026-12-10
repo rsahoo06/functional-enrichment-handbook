@@ -1,6 +1,6 @@
 # 9. Functional enrichment: ORA and GSEA
 
-**Owner:** Rishika · [Resources and troubleshooting](10-resources.md) · [RNA-seq home](README.md)
+**Owner:** Rishika
 
 ## 9.1 Purpose
 
